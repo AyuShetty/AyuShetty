@@ -81,9 +81,9 @@ The strongest projects are intentionally presented as products rather than a cat
 
 | Metric | Snapshot |
 | --- | ---: |
-| Public repositories | **23** |
-| Stars / forks | **4 / 3** |
-| Commits in the latest period | **316** |
+| Public repositories | **27** |
+| Stars / forks | **5 / 3** |
+| Commits in the latest period | **332** |
 | Followers | **4** |
 
 <p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
