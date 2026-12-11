@@ -1,21 +1,21 @@
 {
-  "generated_at": "2026-12-11T18:08:16.903221+00:00",
+  "generated_at": "2026-12-11T18:26:23.694695+00:00",
   "public_repos": 27,
   "total_stars": 5,
   "total_forks": 3,
-  "total_commits_1y": 365,
+  "total_commits_1y": 367,
   "followers": 4,
   "following": 9,
   "top_languages": [
     {
       "language": "TypeScript",
       "bytes": 6076212,
-      "percentage": 81.0
+      "percentage": 80.7
     },
     {
       "language": "JavaScript",
-      "bytes": 416473,
-      "percentage": 5.6
+      "bytes": 417633,
+      "percentage": 5.5
     },
     {
       "language": "Swift",
@@ -34,8 +34,8 @@
     },
     {
       "language": "HTML",
-      "bytes": 202872,
-      "percentage": 2.7
+      "bytes": 225151,
+      "percentage": 3.0
     },
     {
       "language": "Rust",
