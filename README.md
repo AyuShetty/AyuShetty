@@ -71,7 +71,7 @@ Software engineer and 2026 B.Tech graduate building full-stack web products, AI 
   </picture>
 </p>
 
-<p align="center"><sub><strong>27</strong> public repositories · <strong>332</strong> commits (1y) · <strong>106-day</strong> longest streak · Top languages: TypeScript (81.5%), JavaScript (5.6%), Swift (3.7%), CSS (3.2%)</sub></p>
+<p align="center"><sub><strong>27</strong> public repositories · <strong>365</strong> commits (1y) · <strong>106-day</strong> longest streak · Top languages: TypeScript (81.0%), JavaScript (5.6%), Swift (3.7%), Python (3.4%)</sub></p>
 
 ---
 
