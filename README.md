@@ -20,6 +20,7 @@ Software engineer and 2026 B.Tech graduate building full-stack web products, AI 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
 | **[Job Apply Pilot](https://github.com/AyuShetty/job-apply-pilot)** | CDP browser-automation framework driving visible Chrome to fill and verify React, Angular, and Workday job applications across AI coding harnesses. | `Python` · `Playwright` · `Chrome DevTools Protocol` | [Repo](https://github.com/AyuShetty/job-apply-pilot) |
+| **[OinkyMD (AI Study Partner)](https://github.com/AyuShetty/shefali-tutor)** |  |  | [Repo](https://github.com/AyuShetty/shefali-tutor) |
 | **Local AI Agent Infrastructure (InterTalk)** | Multi-agent AI workflow platform using Python, Docker, FastAPI, Next.js, MCP, and local LLMs for task automation, agent orchestration, and execution. | `Python` · `FastAPI` · `Next.js` · `Docker` · `Local LLMs` | Private / Local |
 | **[EIPsInsight v2.0](https://e-i-p-s-insight.vercel.app)** | Ethereum governance analytics platform featuring data visualization, structured data processing, feedback workflows, and backend-driven reporting (ESP-backed). | `TypeScript` · `Next.js` · `React` · `PostgreSQL` | [Repo](https://github.com/AvarchLLC/EIPsInsight) · [Live](https://e-i-p-s-insight.vercel.app) |
 | **DieCast HotWheels Market** | Full-stack e-commerce marketplace featuring user authentication, product listings, search, shopping cart, order management, REST APIs, and production deployment. | `C#` · `ASP.NET Core MVC` · `Entity Framework Core` · `SQL Server` | Private / Local |

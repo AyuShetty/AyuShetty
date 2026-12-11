@@ -16,6 +16,20 @@
       "archive": false
     },
     {
+      "name": "oinkymd",
+      "title": "OinkyMD (AI Study Partner)",
+      "tagline": "Personalized 3rd-year MBBS (RGUHS CBME) study partner with textbook-grounded answers, auto-rescheduling, flashcards, and synced Telegram bot",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "PostgreSQL",
+        "Gemini",
+        "Telegram"
+      ],
+      "repo_url": "https://github.com/AyuShetty/shefali-tutor",
+      "featured": true
+    },
+    {
       "name": "local_ai_agent_infra",
       "title": "Local AI Agent Infrastructure (InterTalk)",
       "description": "Multi-agent AI workflow platform using Python, Docker, FastAPI, Next.js, MCP, and local LLMs for task automation, agent orchestration, and execution.",
