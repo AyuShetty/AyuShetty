@@ -1,74 +1,73 @@
 {
   "positions": [
     {
-      "role": "Product Engineer",
-      "company": "Avarch",
-      "location": "Bangalore, India (Remote)",
-      "start": "2023-01",
-      "end": null,
-      "current": true,
-      "description": "Leading product engineering for AI, infrastructure, and product platforms. Building LOCAL AI INFRASTRUCTURE for distributed local LLM inference, AgentTip payment rails, and security-focused systems.",
-      "achievements": [
-        "Designed product systems that turn complex technical infrastructure into usable interfaces and workflows",
-        "Built LOCAL AI INFRASTRUCTURE — distributed multi-node local LLM orchestration with Playwright browser automation and Open WebUI integration",
-        "Developed AI WORKFLOW AUTOMATION — framework integrating local AI models with browser automation for repetitive engineering tasks",
-        "Contributed to Ethereum Foundation grant milestones for governance tooling",
-        "Published 200+ Ethereum research articles and governance analyses",
-        "Won ENS Pool Prize at ETHMumbai 2026 hackathon",
-        "Led team of 4 engineers on Web3 product initiatives"
-      ],
-      "technologies": ["TypeScript", "Next.js", "React", "Python", "Ollama", "Playwright", "Solidity", "Ethereum", "Docker", "Kubernetes", "PostgreSQL", "Redis", "GitHub Actions"]
-    },
-    {
-      "role": "President",
-      "company": "COPE (Community of Peer Engineers)",
-      "location": "Bangalore, India",
-      "start": "2022-01",
-      "end": "2023-12",
+      "role": "Full-Time Product Engineer Intern",
+      "company": "Avarch LLC",
+      "location": "USA (Remote)",
+      "start": "2025",
+      "end": "2026",
       "current": false,
-      "description": "Led 200+ member student engineering community. Organized hackathons, workshops, and industry mentorship programs. Built internal tools for community management.",
+      "description": "Shipped production React and Next.js features, designed and integrated REST APIs, and collaborated across architecture and deployments.",
       "achievements": [
-        "Scaled community from 50 to 200+ active members",
-        "Organized 12+ hackathons and technical workshops",
-        "Secured sponsorship from 8+ tech companies",
-        "Built community management platform with automated event workflows",
-        "Mentored 50+ students in full-stack and blockchain development"
+        "Developed and shipped production-ready features across React/Next.js applications and backend-integrated systems",
+        "Designed and integrated REST APIs, improving application functionality and maintainability",
+        "Collaborated with cross-functional teams on architecture, deployments, and product delivery"
       ],
-      "technologies": ["React", "Node.js", "TypeScript", "PostgreSQL", "Docker", "GitHub Actions"]
+      "technologies": ["TypeScript", "Next.js", "React", "Python", "REST APIs", "PostgreSQL", "Docker"]
     },
     {
-      "role": "Software Engineering Intern",
-      "company": "Avarch",
-      "location": "Bangalore, India",
-      "start": "2021-06",
-      "end": "2022-12",
+      "role": "Operations & Strategy Intern",
+      "company": "Metaqube | Web3Events",
+      "location": "Remote / Bali",
+      "start": "2026",
+      "end": "2026",
       "current": false,
-      "description": "Early full-stack contributor across developer infrastructure, protocol tooling, and product experiments. Research on distributed systems and secure computation.",
+      "description": "Supported operations, partnerships, and workflow execution across Web3 events including Shiphouse Bali.",
       "achievements": [
-        "Built early product surfaces with React + TypeScript and reusable design-system primitives",
-        "Implemented data ingestion and workflow automation for complex technical systems",
-        "Research on Ethereum governance mechanisms and stakeholder analysis",
-        "Contributed to local-first AI and developer tooling experiments"
+        "Coordinated operations, partner workflows, and event execution across Web3 initiatives"
       ],
-      "technologies": ["React", "TypeScript", "Ethereum", "Solidity", "The Graph", "Node.js", "PostgreSQL"]
+      "technologies": ["Operations", "Partnerships", "Web3 Ecosystem"]
     },
     {
-      "role": "B.Tech Information Science & Engineering",
-      "company": "NMAM Institute of Technology (VTU)",
+      "role": "Technical Contributor & Author",
+      "company": "EtherWorld",
+      "location": "Remote",
+      "start": "2024",
+      "end": "2026",
+      "current": false,
+      "description": "Published 250+ technical articles on Ethereum and protocol development, and contributed to products supported by the Ethereum Ecosystem Support Program (ESP).",
+      "achievements": [
+        "Published 250+ technical articles on Ethereum, blockchain infrastructure, and protocol development",
+        "Contributed to products supported through the Ethereum Ecosystem Support Program (ESP)"
+      ],
+      "technologies": ["Ethereum", "EIPs", "Next.js", "TypeScript"]
+    },
+    {
+      "role": "President (2025-2026) & Vice-President (2024-2025)",
+      "company": "COPE NMAMIT",
+      "location": "Nitte, Karnataka",
+      "start": "2024",
+      "end": "2026",
+      "current": false,
+      "description": "Led a 25+ member student organization and held leadership roles across 10+ campus technical clubs including GDG NMAMIT and CSI NMAMIT.",
+      "achievements": [
+        "Led 25+ member student organization at NMAM Institute of Technology",
+        "Active leadership across Google Developers Club NMAMIT and Computer Science Society of India NMAMIT"
+      ],
+      "technologies": ["Leadership", "Community", "Technical Workshops"]
+    },
+    {
+      "role": "B.Tech in Information Science & Engineering",
+      "company": "NMAM Institute of Technology (NMAMIT), Nitte",
       "location": "Nitte, Karnataka, India",
-      "start": "2017-08",
-      "end": "2021-05",
+      "start": "2022",
+      "end": "2026",
       "current": false,
-      "description": "Focus: Distributed Systems, Compilers, Cryptography, Computer Networks. Final year thesis: 'Efficient State Synchronization in Byzantine Environments'. Active in ACM student chapter.",
+      "description": "Bachelor of Technology in Information Science & Engineering (2022-2026).",
       "achievements": [
-        "Published research on consensus optimization at [Conference]",
-        "Built experimental blockchain runtime in Rust for thesis",
-        "Teaching Assistant for Operating Systems & Computer Networks",
-        "ACM Student Chapter Vice Chair — organized 15+ technical events",
-        "Google Developer Student Club Core Team member",
-        "Finalist at Smart India Hackathon 2020"
+        "2026 Graduate in Information Science & Engineering"
       ],
-      "technologies": ["Rust", "C++", "Go", "Linux Kernel", "Distributed Systems", "Cryptography", "Compilers"]
+      "technologies": ["Data Structures", "DBMS", "Operating Systems", "Computer Networks", "Full-Stack Engineering"]
     }
   ]
 }

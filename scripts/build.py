@@ -29,224 +29,194 @@ def text(value: object) -> str:
     return html.escape(str(value), quote=False)
 
 
-def attr(value: object) -> str:
-    """Escape user-controlled values for SVG attributes."""
-    return html.escape(str(value), quote=True)
-
-
 def build_hero(profile: dict, meta: dict) -> str:
-    """Create a static, GitHub-safe hero banner."""
+    """Create a static, crisp, GitHub-safe SVG hero banner."""
     name = text(profile.get("name", "Ayush N Shetty"))
-    title = text(profile.get("title", "Product Engineer"))
-    subtitle_value = str(profile.get("subtitle", "AI systems | Ethereum | Developer infrastructure"))
-    subtitle_value = subtitle_value.replace("·", " | ").replace("—", "-").replace("&", "and")
+    title = text(profile.get("title", "Software Engineer · Full-Stack & AI Systems"))
+    subtitle_value = str(profile.get("subtitle", "Full-Stack Web · Local & Agentic AI · Ethereum Tooling"))
     subtitle = text(subtitle_value)
-    version = text(meta.get("version", "3.0.0"))
-    codename = text(meta.get("codename", "AYU.OS Core"))
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">{name} — {title}</title>
+    location = text(profile.get("location", "Bengaluru, India"))
+    website = text(str(profile.get("website", "https://ayushetty.me")).replace("https://", ""))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+  <title id="title">{name} | {title}</title>
   <desc id="desc">{subtitle}</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#09090b"/>
-      <stop offset="0.62" stop-color="#111827"/>
-      <stop offset="1" stop-color="#1c1917"/>
+      <stop offset="0.58" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#18181b"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="0.55" stop-color="#f97316"/>
       <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
     </linearGradient>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="1"/>
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
     </pattern>
   </defs>
-  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="23" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
-  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
-  <path d="M 0 250 C 260 180, 480 285, 780 205 S 1080 150, 1200 185" fill="none" stroke="url(#glow)" stroke-width="2" opacity="0.9"/>
-  <rect x="72" y="54" width="7" height="192" rx="3.5" fill="#ef4444"/>
-  <circle cx="1030" cy="74" r="5" fill="#22c55e"/>
-  <text x="1050" y="80" fill="#a1a1aa" font-family="Courier New, Courier, monospace" font-size="14" letter-spacing="2">ONLINE / {version}</text>
-  <text x="112" y="105" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">{name}</text>
-  <text x="112" y="148" fill="#fca5a5" font-family="Courier New, Courier, monospace" font-size="17" letter-spacing="1">{title.upper()}  /  {codename}</text>
-  <text x="112" y="196" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="17">{subtitle}</text>
-  <text x="112" y="236" fill="#94a3b8" font-family="Courier New, Courier, monospace" font-size="13">BUILDING USEFUL SYSTEMS AT THE EDGE OF AI, WEB3, AND PRODUCT ENGINEERING</text>
+  <rect width="1200" height="250" rx="20" fill="url(#bg)"/>
+  <rect width="1200" height="250" rx="20" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="248" rx="19" fill="none" stroke="#ffffff" stroke-opacity="0.12"/>
+  <path d="M 0 210 C 260 155, 520 238, 820 175 S 1090 135, 1200 165" fill="none" stroke="url(#accent-line)" stroke-width="2" opacity="0.85"/>
+  <rect x="64" y="48" width="6" height="154" rx="3" fill="#ef4444"/>
+  <rect x="852" y="46" width="284" height="32" rx="16" fill="#09090b" fill-opacity="0.7" stroke="#22c55e" stroke-opacity="0.45"/>
+  <circle cx="872" cy="62" r="4.5" fill="#22c55e"/>
+  <text x="886" y="66" fill="#e2e8f0" font-family="Courier New, Courier, monospace" font-size="12" letter-spacing="1">OPEN TO FULL-TIME SWE ROLES</text>
+  <text x="96" y="96" fill="#f8fafc" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">{name}</text>
+  <text x="96" y="136" fill="#fca5a5" font-family="Courier New, Courier, monospace" font-size="16" letter-spacing="0.5">{title}</text>
+  <text x="96" y="172" fill="#cbd5e1" font-family="Arial, Helvetica, sans-serif" font-size="16">{subtitle}</text>
+  <text x="96" y="204" fill="#94a3b8" font-family="Courier New, Courier, monospace" font-size="13">{location}  |  {website}  |  2026 B.Tech ISE</text>
 </svg>
 '''
 
 
 def write_assets(profile: dict, meta: dict) -> None:
-    """Refresh only the tracked profile asset directory."""
+    """Refresh tracked SVG profile banner."""
     ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     (ASSETS_DIR / "hero.svg").write_text(build_hero(profile, meta), encoding="utf-8")
 
 
+def _format_project_row(project: dict) -> str:
+    title = project.get("title", project.get("name", "Project"))
+    repo = project.get("repo_url", "")
+    demo = project.get("demo_url", "")
+    links = []
+    if repo:
+        links.append(f"[Repo]({repo})")
+    if demo:
+        links.append(f"[Live]({demo})")
+    if not links:
+        links.append("Private / Local")
+    stack = " · ".join(f"`{item}`" for item in project.get("tech_stack", [])[:5])
+    description = project.get("description", "").replace("|", "\\|")
+    primary_url = demo or repo
+    title_cell = f"[{title}]({primary_url})" if primary_url else title
+    return f"| **{title_cell}** | {description} | {stack} | {' · '.join(links)} |"
+
+
 def project_rows(projects: dict) -> list[str]:
-    rows = []
-    for project in projects.get("featured", []):
-        if not project.get("featured", True):
-            continue
-        title = project.get("title", project.get("name", "Project"))
-        repo = project.get("repo_url", "")
-        demo = project.get("demo_url", "")
-        links = [f"[Repo]({repo})"] if repo else []
-        if demo:
-            links.append(f"[Demo]({demo})")
-        stack = " · ".join(f"`{item}`" for item in project.get("tech_stack", [])[:6])
-        description = project.get("description", "").replace("|", "\\|")
-        title_cell = f"[{title}]({repo})" if repo else title
-        rows.append(f"| **{title_cell}** | {description} | {stack} | {' · '.join(links)} |")
-    return rows
+    return [
+        _format_project_row(project)
+        for project in projects.get("featured", [])
+        if project.get("featured", True)
+    ]
+
+
+def archive_project_rows(projects: dict) -> list[str]:
+    return [
+        _format_project_row(project)
+        for project in projects.get("featured", [])
+        if project.get("archive", False)
+    ]
 
 
 def experience_rows(experience: dict) -> list[str]:
     rows = []
-    for position in experience.get("positions", [])[:3]:
+    for position in experience.get("positions", []):
+        start = position.get("start", "")
         end = "Present" if position.get("current") else position.get("end", "")
-        period = f"{position.get('start', '')} – {end}"
-        company = position.get("company", "")
-        role = position.get("role", "")
+        period = start if start == end else f"{start} - {end}"
+        company = position.get("company", "").replace("|", "\\|")
+        role = position.get("role", "").replace("|", "\\|")
         summary = position.get("description", "").replace("|", "\\|")
         rows.append(f"| **{role}**<br>{company} | {period} | {summary} |")
     return rows
 
 
-def objective_rows(objectives: dict) -> list[str]:
-    rows = []
-    for objective in objectives.get("objectives", [])[:4]:
-        title = objective.get("title", "Objective")
-        progress = objective.get("progress", "—")
-        description = objective.get("description", "").replace("|", "\\|")
-        rows.append(f"| **{title}** | `{progress}%` | {description} |")
-    return rows
-
-
-def contact_rows(contact: dict) -> list[str]:
-    rows = []
-    for channel in contact.get("channels", []):
-        label = channel.get("channel", "Contact")
-        handle = channel.get("handle", label)
-        url = channel.get("url", "")
-        if url:
-            rows.append(f"| **{label}** | [{handle}]({url}) |")
-    return rows
-
-
 def build_readme(data: dict) -> str:
     profile = data["profile"]
-    meta = data["meta"]
     skills = data["skills"]
     projects = data["projects"]
     experience = data["experience"]
-    objectives = data["objectives"]
-    contact = data["contact"]
     stats = data["stats"]
 
-    language_items = []
+    skill_rows = []
     for category in skills.get("categories", []):
         items = [f"`{item.get('name', '')}`" for item in category.get("items", [])]
         if items:
-            language_items.append(f"| **{category.get('name', 'Stack')}** | {' · '.join(items)} |")
+            skill_rows.append(f"| **{category.get('name', 'Stack')}** | {' · '.join(items)} |")
 
-    stats_rows = [
-        f"| Public repositories | **{stats.get('public_repos', '—')}** |",
-        f"| Stars / forks | **{stats.get('total_stars', '—')} / {stats.get('total_forks', '—')}** |",
-        f"| Commits in the latest period | **{stats.get('total_commits_1y', '—')}** |",
-        f"| Followers | **{stats.get('followers', '—')}** |",
-    ]
+    more_projects = archive_project_rows(projects)
 
-    focus_rows = [
-        "| **AI systems** | Local LLM orchestration, browser agents, workflow automation, and human-in-the-loop tooling. |",
-        "| **Ethereum** | Governance analytics, EIP diagnostics, protocol tooling, and verifiable learning experiences. |",
-        "| **Product engineering** | Full-stack systems, developer infrastructure, design systems, and reliable delivery. |",
-        "| **Security research** | Biometric key derivation, MPC/TSS exploration, and privacy-preserving local-first systems. |",
-    ]
+    public_repos = stats.get("public_repos", 27)
+    total_commits = stats.get("total_commits_1y", 332)
+    longest_streak = stats.get("streak_longest", 106)
+    top_langs = ", ".join(
+        f"{lang['language']} ({lang['percentage']}%)"
+        for lang in stats.get("top_languages", [])[:4]
+    ) or "TypeScript, JavaScript, Swift, Python"
 
     lines = [
-        '<p align="center"><img src="assets/profile/sky-cat.gif" alt="Animated AYU.OS Interface Exhibition with curated product artifacts, editorial gallery framing, GitHub-native dark mode, and Nova as a roaming curator" width="100%"></p>',
-        '<p align="center"><sub>Nova, the pixel-art AYU.OS curator · slow route · walk, idle, sleep, wake, greet · <a href="assets/profile/sky-cat-still.png">static frame</a></sub></p>',
+        '<p align="center">',
+        '  <a href="https://ayushetty.me">',
+        '    <img src="assets/profile/hero.svg" alt="Ayush N Shetty - Software Engineer, Full-Stack and AI Systems" width="100%">',
+        "  </a>",
+        "</p>",
         "",
-        "<details>",
-        "<summary>Open accessible text profile, links, and project details</summary>",
-        "",
-        f"# {profile.get('name', 'Ayush N Shetty')}",
-        f"**{profile.get('title', 'Product Engineer')}** · {profile.get('location', 'Bangalore, India')} · {profile.get('timezone', 'UTC+5:30')}",
+        '<p align="center">',
+        '  <a href="https://ayushetty.me"><img src="https://img.shields.io/badge/Portfolio-ayushetty.me-09090b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>',
+        '  <a href="https://linkedin.com/in/ayushetty"><img src="https://img.shields.io/badge/LinkedIn-ayushetty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>',
+        '  <a href="https://x.com/AyuShettyEth"><img src="https://img.shields.io/badge/X-@AyuShettyEth-09090b?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>',
+        '  <a href="mailto:ayush.avarch@gmail.com"><img src="https://img.shields.io/badge/Email-ayush.avarch@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>',
+        "</p>",
         "",
         profile.get("bio", ""),
         "",
-        f"[Portfolio]({profile.get('website', 'https://ayushetty.me')}) · [GitHub](https://github.com/AyuShetty) · [LinkedIn](https://linkedin.com/in/ayushetty) · [X](https://x.com/AyuShettyEth)",
+        f"> **Status:** {profile.get('availability', 'Open to Full-Time SWE / Full-Stack / AI Systems Roles')} · **Location:** {profile.get('location', 'Bengaluru, India')} · **Portfolio:** [ayushetty.me](https://ayushetty.me)",
         "",
-        "> **System status:** online. Open to interesting problems across AI infrastructure, Ethereum protocols, and developer experience.",
-        "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
-        "",
-        "## What I build",
-        "",
-        "| Focus | Current direction |",
-        "| --- | --- |",
-        *focus_rows,
-        "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
-        "",
-        "## Selected work",
-        "",
-        "The strongest projects are intentionally presented as products rather than a catalogue of every experiment.",
+        "## Featured Work",
         "",
         "| Project | What it does | Stack | Links |",
         "| --- | --- | --- | --- |",
         *project_rows(projects),
         "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
+    ]
+
+    if more_projects:
+        lines.extend([
+            "<details>",
+            "<summary>More shipped & R&D projects (Computer Vision, Web3, Collaborative Apps)</summary>",
+            "",
+            "| Project | What it does | Stack | Links |",
+            "| --- | --- | --- | --- |",
+            *more_projects,
+            "",
+            "</details>",
+            "",
+        ])
+
+    lines.extend([
+        "## Experience & Education",
         "",
-        "## Technical range",
-        "",
-        "| Area | Tools and technologies |",
-        "| --- | --- |",
-        *language_items,
-        "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
-        "",
-        "## Experience",
-        "",
-        "| Role | Period | Scope |",
+        "| Role | Period | Highlights |",
         "| --- | --- | --- |",
         *experience_rows(experience),
         "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
+        "## Tech Stack",
         "",
-        "## Current objectives",
-        "",
-        "| Objective | Progress | Direction |",
-        "| --- | ---: | --- |",
-        *objective_rows(objectives),
-        "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
-        "",
-        "## GitHub telemetry",
-        "",
-        "| Metric | Snapshot |",
-        "| --- | ---: |",
-        *stats_rows,
-        "",
-        '<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>',
-        "",
-        "## Connect",
-        "",
-        "| Channel | Link |",
+        "| Area | Technologies |",
         "| --- | --- |",
-        *contact_rows(contact),
+        *skill_rows,
+        "",
+        "## GitHub Activity",
+        "",
+        '<p align="center">',
+        '  <picture>',
+        '    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake-dark.svg">',
+        '    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake.svg">',
+        '    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake-dark.svg" width="100%">',
+        "  </picture>",
+        "</p>",
+        "",
+        f"<p align=\"center\"><sub><strong>{public_repos}</strong> public repositories · <strong>{total_commits}</strong> commits (1y) · <strong>{longest_streak}-day</strong> longest streak · Top languages: {top_langs}</sub></p>",
         "",
         "---",
         "",
-        f"> {profile.get('tagline', 'Shipping real products. Exploring MPC/TSS security. Code that actually scales.')}",
-        ">",
-        f"> AYU.OS profile build **v{meta.get('version', '3.0.0')}** · The README is generated from [`data/`](data/) and the visual system lives in [`components/`](components/).",
+        '<p align="center"><sub>Built by <a href="https://ayushetty.me">Ayush N Shetty</a> · Bengaluru, India · <a href="mailto:ayush.avarch@gmail.com">ayush.avarch@gmail.com</a></sub></p>',
         "",
-        "<p align=\"center\"><sub>Built with care in Bangalore. Designed to be useful before it is impressive.</sub></p>",
-        "",
-        "</details>",
-        "",
-    ]
+    ])
+
     return "\n".join(lines)
 
 
@@ -279,7 +249,7 @@ def main() -> None:
     print("AYU.OS profile build complete")
     print(f"  README: {ROOT / 'README.md'}")
     print(f"  Assets: {ASSETS_DIR}")
-    print(f"  Version: {meta.get('version', '3.0.0')}")
+    print(f"  Version: {meta.get('version', '4.0.0')}")
 
 
 if __name__ == "__main__":

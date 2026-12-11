@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import json
 import re
-import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -44,16 +44,18 @@ def main() -> None:
     readme = readme_path.read_text(encoding="utf-8")
     if "<svg" in readme.lower() or "<?xml" in readme.lower():
         fail("README.md contains raw SVG/XML; use a linked asset instead")
-    required_assets = {
-        "assets/profile/sky-cat.gif": "animated sky banner",
-        "assets/profile/sky-cat-still.png": "static sky fallback",
-        "assets/profile/sky-divider.svg": "sky divider",
-    }
-    for relative_path, label in required_assets.items():
-        if relative_path not in readme:
-            fail(f"README.md does not reference {label}: {relative_path}")
-        if not (ROOT / relative_path).exists():
-            fail(f"{label} is missing: {relative_path}")
+
+    hero_rel = "assets/profile/hero.svg"
+    hero_path = ROOT / hero_rel
+    if hero_rel not in readme:
+        fail(f"README.md does not reference hero banner: {hero_rel}")
+    if not hero_path.exists():
+        fail(f"hero banner is missing: {hero_rel}")
+    try:
+        ET.parse(hero_path)
+    except ET.ParseError as exc:
+        fail(f"hero.svg XML parse error: {exc}")
+
     if re.search(r"\]\(\s*\)", readme):
         fail("README.md contains an empty Markdown link")
 
@@ -63,16 +65,13 @@ def main() -> None:
             if parsed.scheme not in {"http", "https"} or not parsed.netloc:
                 fail(f"invalid URL in {path}: {url}")
 
-    # Every AyuShetty GitHub repository link used by the profile must be a valid
-    # repository-shaped URL. Network reachability is checked in a separate job
-    # when credentials and rate limits are available.
     for url in re.findall(r"https://github\.com/AyuShetty/[A-Za-z0-9_.-]+", readme):
         if url.endswith("/AyuShetty"):
             continue
         if urlparse(url).path.count("/") < 2:
             fail(f"malformed GitHub repository URL: {url}")
 
-    print("[PASS] JSON data, README safety checks, and profile asset checks")
+    print("[PASS] JSON data, README safety checks, and hero SVG checks")
 
 
 if __name__ == "__main__":

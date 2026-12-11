@@ -1,48 +1,41 @@
 {
   "channels": [
     {
-      "channel": "GitHub",
-      "handle": "AyuShetty",
-      "url": "https://github.com/AyuShetty",
-      "primary": true,
-      "icon": "github"
-    },
-    {
-      "channel": "Email",
-      "handle": "ayush@ayushetty.me",
-      "url": "mailto:ayush@ayushetty.me",
-      "primary": true,
-      "icon": "mail"
-    },
-    {
-      "channel": "Website / Portfolio",
+      "channel": "Portfolio",
       "handle": "ayushetty.me",
       "url": "https://ayushetty.me",
       "primary": true,
       "icon": "globe"
     },
     {
+      "channel": "Email",
+      "handle": "ayush.avarch@gmail.com",
+      "url": "mailto:ayush.avarch@gmail.com",
+      "primary": true,
+      "icon": "mail"
+    },
+    {
       "channel": "LinkedIn",
-      "handle": "ayushetty",
+      "handle": "linkedin.com/in/ayushetty",
       "url": "https://linkedin.com/in/ayushetty",
-      "primary": false,
+      "primary": true,
       "icon": "linkedin"
     },
     {
-      "channel": "X (Twitter)",
+      "channel": "GitHub",
+      "handle": "github.com/AyuShetty",
+      "url": "https://github.com/AyuShetty",
+      "primary": true,
+      "icon": "github"
+    },
+    {
+      "channel": "X",
       "handle": "@AyuShettyEth",
       "url": "https://x.com/AyuShettyEth",
       "primary": false,
       "icon": "twitter"
-    },
-    {
-      "channel": "Instagram",
-      "handle": "ayushetty.eth",
-      "url": "https://instagram.com/ayushetty.eth",
-      "primary": false,
-      "icon": "instagram"
     }
   ],
-  "preferred": "GitHub Issues or Email",
-  "availability_note": "Open to interesting problems in AI agents, Ethereum protocols, and developer infrastructure"
+  "preferred": "Email or LinkedIn",
+  "availability_note": "Open to full-time Software Engineer, Full-Stack, Backend, and AI Systems roles."
 }

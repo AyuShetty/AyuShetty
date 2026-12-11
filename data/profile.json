@@ -1,19 +1,21 @@
 {
   "name": "Ayush N Shetty",
-  "title": "Product Engineer",
-  "subtitle": "Local AI Systems · Developer Infrastructure · Security Research · Product Engineering",
-  "location": "Bangalore, India",
-  "bio": "Product engineer building local AI systems, developer infrastructure, security experiments, and calm interfaces. I care about turning difficult technical ideas into useful products with an obsessive focus on detail and design refinement.",
+  "title": "Software Engineer · Full-Stack & AI Systems",
+  "subtitle": "Full-Stack Web · Local & Agentic AI · Ethereum Tooling",
+  "location": "Bengaluru, India",
+  "education": "B.Tech Information Science & Engineering, NMAMIT Nitte (2026)",
+  "bio": "Software engineer and 2026 B.Tech graduate building full-stack web products, AI agent infrastructure, and Ethereum protocol tooling. Previously Product Engineer Intern at Avarch LLC (USA, Remote) and Operations & Strategy Intern at Metaqube | Web3Events.",
   "avatar_url": "https://github.com/AyuShetty.png",
   "pronouns": "he/him",
   "timezone": "UTC+5:30",
-  "availability": "Open to interesting problems",
+  "availability": "Open to Full-Time SWE / Full-Stack / AI Systems Roles",
   "started_coding": 2018,
   "website": "https://ayushetty.me",
-  "tagline": "Shipping real products. Exploring MPC/TSS security. Code that actually scales.",
+  "email": "ayush.avarch@gmail.com",
+  "tagline": "Shipping real products across TypeScript, Python, C#, and AI systems.",
   "meta": {
-    "version": "3.0.0",
-    "codename": "AYU.OS Core",
+    "version": "4.0.0",
+    "codename": "AYU.OS",
     "module_count": 8
   }
 }

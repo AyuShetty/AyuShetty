@@ -1,110 +1,78 @@
-<p align="center"><img src="assets/profile/sky-cat.gif" alt="Animated AYU.OS Interface Exhibition with curated product artifacts, editorial gallery framing, GitHub-native dark mode, and Nova as a roaming curator" width="100%"></p>
-<p align="center"><sub>Nova, the pixel-art AYU.OS curator · slow route · walk, idle, sleep, wake, greet · <a href="assets/profile/sky-cat-still.png">static frame</a></sub></p>
+<p align="center">
+  <a href="https://ayushetty.me">
+    <img src="assets/profile/hero.svg" alt="Ayush N Shetty - Software Engineer, Full-Stack and AI Systems" width="100%">
+  </a>
+</p>
 
-<details>
-<summary>Open accessible text profile, links, and project details</summary>
+<p align="center">
+  <a href="https://ayushetty.me"><img src="https://img.shields.io/badge/Portfolio-ayushetty.me-09090b?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/ayushetty"><img src="https://img.shields.io/badge/LinkedIn-ayushetty-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/AyuShettyEth"><img src="https://img.shields.io/badge/X-@AyuShettyEth-09090b?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
+  <a href="mailto:ayush.avarch@gmail.com"><img src="https://img.shields.io/badge/Email-ayush.avarch@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-# Ayush N Shetty
-**Product Engineer** · Bangalore, India · UTC+5:30
+Software engineer and 2026 B.Tech graduate building full-stack web products, AI agent infrastructure, and Ethereum protocol tooling. Previously Product Engineer Intern at Avarch LLC (USA, Remote) and Operations & Strategy Intern at Metaqube | Web3Events.
 
-Product engineer building local AI systems, developer infrastructure, security experiments, and calm interfaces. I care about turning difficult technical ideas into useful products with an obsessive focus on detail and design refinement.
+> **Status:** Open to Full-Time SWE / Full-Stack / AI Systems Roles · **Location:** Bengaluru, India · **Portfolio:** [ayushetty.me](https://ayushetty.me)
 
-[Portfolio](https://ayushetty.me) · [GitHub](https://github.com/AyuShetty) · [LinkedIn](https://linkedin.com/in/ayushetty) · [X](https://x.com/AyuShettyEth)
-
-> **System status:** online. Open to interesting problems across AI infrastructure, Ethereum protocols, and developer experience.
-
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
-
-## What I build
-
-| Focus | Current direction |
-| --- | --- |
-| **AI systems** | Local LLM orchestration, browser agents, workflow automation, and human-in-the-loop tooling. |
-| **Ethereum** | Governance analytics, EIP diagnostics, protocol tooling, and verifiable learning experiences. |
-| **Product engineering** | Full-stack systems, developer infrastructure, design systems, and reliable delivery. |
-| **Security research** | Biometric key derivation, MPC/TSS exploration, and privacy-preserving local-first systems. |
-
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
-
-## Selected work
-
-The strongest projects are intentionally presented as products rather than a catalogue of every experiment.
+## Featured Work
 
 | Project | What it does | Stack | Links |
 | --- | --- | --- | --- |
-| **LOCAL AI INFRASTRUCTURE** | Distributed AI workflow platform using Python, Ollama, Docker, Playwright and Open WebUI for autonomous orchestration and local LLM execution across multiple systems. | `Python` · `Ollama` · `Docker` · `Playwright` · `Open WebUI` · `Kubernetes` |  |
-| **[FACIAL KEYGEN — Biometric Cryptographic Key Derivation](https://github.com/AyuShetty/Facial-Keygen)** | Python-based biometric authentication system generating cryptographic keys from facial biometrics using computer vision and ML for post-quantum security research. | `Python` · `OpenCV` · `MediaPipe` · `PyTorch` · `Cryptography` · `NumPy` | [Repo](https://github.com/AyuShetty/Facial-Keygen) |
-| **[AIRGESTURE — Touchless Presentation Control](https://github.com/AyuShetty/AirGesture)** | Real-time computer vision app using OpenCV and MediaPipe that translates hand gestures into presentation controls for touchless classroom interaction. | `Python` · `OpenCV` · `MediaPipe` · `PyAutoGUI` · `NumPy` | [Repo](https://github.com/AyuShetty/AirGesture) |
-| **[THIS PORTFOLIO — Immersive 3D Developer Portfolio](https://github.com/AyuShetty/PortFolio)** | Immersive developer portfolio with a 3D dome gallery, scroll-driven animations, and an editorial bronze design system. Next.js + Three.js + custom design tokens. | `Next.js` · `TypeScript` · `Three.js` · `React Three Fiber` · `GSAP` · `Tailwind CSS` | [Repo](https://github.com/AyuShetty/PortFolio) · [Demo](https://ayushetty.me) |
-| **[AGENTTIP — x402 Tipping Layer](https://github.com/AyuShetty/AgenTip)** | A payment layer for the internet where humans tip, AI agents pay, and creators earn USDC on Base. | `TypeScript` · `Python` · `Base` · `USDC` · `x402` · `Prisma` | [Repo](https://github.com/AyuShetty/AgenTip) |
-| **[CLEARVIEW — Calm Information Systems](https://github.com/AyuShetty/clearview)** | A full-stack interface experiment for turning complex information into a clear, focused product experience. | `Next.js` · `TypeScript` · `React` · `Tailwind CSS` · `Supabase` | [Repo](https://github.com/AyuShetty/clearview) |
-| **[AJAIA DOCS — Collaborative Document Systems](https://github.com/AyuShetty/ajaia-docs-ayush)** | A production-grade Google Docs-style workspace with rich text, permissions, local file parsing, seeded multi-user context, and low-latency persistence. | `Next.js` · `TypeScript` · `Rich Text` · `Supabase` · `Tailwind CSS` | [Repo](https://github.com/AyuShetty/ajaia-docs-ayush) |
-| **[AYU.OS — This Profile as an Operating System](https://github.com/AyuShetty/AyuShetty)** | A fictional operating system expressed through a GitHub profile. Component-driven SVG design system, automated build pipeline, and token-based theming. | `Python` · `SVG` · `Jinja2` · `GitHub Actions` · `Design Tokens` · `SVGO` | [Repo](https://github.com/AyuShetty/AyuShetty) |
+| **[Job Apply Pilot](https://github.com/AyuShetty/job-apply-pilot)** | CDP browser-automation framework driving visible Chrome to fill and verify React, Angular, and Workday job applications across AI coding harnesses. | `Python` · `Playwright` · `Chrome DevTools Protocol` | [Repo](https://github.com/AyuShetty/job-apply-pilot) |
+| **[OinkyMD (Shefali Tutor)](https://oinkymd.ayushetty.me)** | Personalized 3rd-year MBBS AI study partner with Gemini, RGUHS curriculum modes, spaced flashcards, auto-rescheduler, and a synced Telegram bot. | `Python` · `FastAPI` · `SQLite` · `Gemini` | [Repo](https://github.com/AyuShetty/shefali-tutor) · [Live](https://oinkymd.ayushetty.me) |
+| **[EIPsInsight v2.0 & Eth.Ed](https://e-i-p-s-insight.vercel.app)** | Ethereum governance analytics and interactive Web3 learning platform with ENS certificates, backed through the Ethereum Ecosystem Support Program (ESP). | `TypeScript` · `Next.js` · `React` · `PostgreSQL` | [Repo](https://github.com/AvarchLLC/EIPsInsight) · [Live](https://e-i-p-s-insight.vercel.app) |
+| **DieCast HotWheels Market** | Production full-stack e-commerce marketplace featuring user authentication, product search, shopping cart, order management, and REST APIs. | `C#` · `ASP.NET Core MVC` · `Entity Framework Core` · `SQL Server` | Private / Local |
+| **[ViralLens RAG](https://github.com/AyuShetty/virallens-rag)** | Multi-tenant, citation-first document Q&A app with table-preserving PDF ingestion, document versioning, and a zero-config local TF-IDF fallback. | `TypeScript` · `Next.js` · `Express` · `SQLite` | [Repo](https://github.com/AyuShetty/virallens-rag) |
+| **[Sankalpa BDA Gunjuru](https://bda-sankalpa-gunjur.ayushetty.me)** | Mobile-first civic work review and committee tracker built for real community inspection and status workflows. | `HTML` · `JavaScript` · `Vercel` | [Repo](https://github.com/AyuShetty/sankalpa-bda-gunjuru-work-review) · [Live](https://bda-sankalpa-gunjur.ayushetty.me) |
+| **[AgenTip](https://github.com/AyuShetty/AgenTip)** | x402 payment layer on Base where humans tip, AI agents pay programmatically, and creators settle USDC. | `TypeScript` · `Python` · `Base` · `x402` · `Prisma` | [Repo](https://github.com/AyuShetty/AgenTip) |
+| **[3D Developer Portfolio](https://ayushetty.me)** | Personal developer portfolio featuring an interactive 3D dome gallery, scroll-driven motion, and custom design tokens. | `Next.js` · `TypeScript` · `Three.js` · `GSAP` · `Tailwind CSS` | [Repo](https://github.com/AyuShetty/PortFolio) · [Live](https://ayushetty.me) |
 
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
+<details>
+<summary>More shipped & R&D projects (Computer Vision, Web3, Collaborative Apps)</summary>
 
-## Technical range
+| Project | What it does | Stack | Links |
+| --- | --- | --- | --- |
+| **[Facial Keygen](https://github.com/AyuShetty/Facial-Keygen)** | Biometric cryptographic key derivation research pipeline using facial embeddings and computer vision. | `Python` · `OpenCV` · `MediaPipe` · `PyTorch` | [Repo](https://github.com/AyuShetty/Facial-Keygen) |
+| **[AirGesture](https://github.com/AyuShetty/AirGesture)** | Real-time hand gesture recognition for touchless presentation and screen control. | `Python` · `OpenCV` · `MediaPipe` · `PyAutoGUI` | [Repo](https://github.com/AyuShetty/AirGesture) |
+| **[Eth.Ed Learning Platform](https://ethed.xyz)** | Interactive Web3 learning platform with AI tutoring, ENS certificates, and on-chain credentials. | `Next.js` · `TypeScript` · `Ethereum` · `ENS` | [Repo](https://github.com/AyuShetty/ethed-frontend) · [Live](https://ethed.xyz) |
+| **[Ajaia Docs](https://ajaia-docs-ayush1.vercel.app)** | Collaborative rich-text document workspace with role-based permissions, local file parsing, and debounced persistence. | `Next.js` · `TypeScript` · `Tailwind CSS` | [Repo](https://github.com/AyuShetty/ajaia-docs-ayush1) · [Live](https://ajaia-docs-ayush1.vercel.app) |
+| **[ReLikeVibes](https://relikevibes.vercel.app)** | Responsive modern portfolio web application built with React, Next.js, and motion animations. | `Next.js` · `React` · `TypeScript` · `Vercel` | [Repo](https://github.com/AyuShetty/ReLikeVibes) · [Live](https://relikevibes.vercel.app) |
 
-| Area | Tools and technologies |
-| --- | --- |
-| **Languages** | `TypeScript` · `Python` · `Solidity` · `Swift` · `JavaScript` · `Go` · `Rust` · `Java` · `C` |
-| **Frontend & Interaction** | `Next.js` · `React` · `React Native` · `Tailwind CSS` · `Framer Motion` · `Three.js / 3D Web` · `WebGL / Shaders` |
-| **Systems & Cloud** | `Docker` · `Kubernetes` · `AWS / GCP` · `Linux Systems` · `CI/CD (GitHub Actions)` · `PostgreSQL` · `Redis` · `gRPC / Protocol Buffers` |
-| **AI & Local LLMs** | `Ollama` · `Playwright` · `LangGraph / LangChain` · `Local LLM Orchestration` · `Browser Automation` · `Open WebUI` · `Computer Vision (OpenCV, MediaPipe)` |
-| **Blockchain & Web3** | `Ethereum Protocol` · `EIP Analysis & Tooling` · `Solidity / Smart Contracts` · `MPC / TSS Cryptography` · `ENS / ENS-based Systems` · `Foundry / Hardhat` · `Governance Analytics` |
-| **Focus Areas** | `Systems Design` · `Developer Experience (DX)` · `Product Engineering` · `Autonomous AI Agents` · `Design Systems & SVG Engineering` · `IoT / Embedded (ESP32)` |
+</details>
 
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
+## Experience & Education
 
-## Experience
-
-| Role | Period | Scope |
+| Role | Period | Highlights |
 | --- | --- | --- |
-| **Product Engineer**<br>Avarch | 2023-01 – Present | Leading product engineering for AI, infrastructure, and product platforms. Building LOCAL AI INFRASTRUCTURE for distributed local LLM inference, AgentTip payment rails, and security-focused systems. |
-| **President**<br>COPE (Community of Peer Engineers) | 2022-01 – 2023-12 | Led 200+ member student engineering community. Organized hackathons, workshops, and industry mentorship programs. Built internal tools for community management. |
-| **Software Engineering Intern**<br>Avarch | 2021-06 – 2022-12 | Early full-stack contributor across developer infrastructure, protocol tooling, and product experiments. Research on distributed systems and secure computation. |
+| **Full-Time Product Engineer Intern**<br>Avarch LLC | 2025 - 2026 | Shipped production React and Next.js features, designed and integrated REST APIs, and collaborated across architecture and deployments. |
+| **Operations & Strategy Intern**<br>Metaqube \| Web3Events | 2026 | Supported operations, partnerships, and workflow execution across Web3 events including Shiphouse Bali. |
+| **Technical Contributor & Author**<br>EtherWorld | 2024 - 2026 | Published 250+ technical articles on Ethereum and protocol development, and contributed to products supported by the Ethereum Ecosystem Support Program (ESP). |
+| **President (2025-2026) & Vice-President (2024-2025)**<br>COPE NMAMIT | 2024 - 2026 | Led a 25+ member student organization and held leadership roles across 10+ campus technical clubs including GDG NMAMIT and CSI NMAMIT. |
+| **B.Tech in Information Science & Engineering**<br>NMAM Institute of Technology (NMAMIT), Nitte | 2022 - 2026 | Bachelor of Technology in Information Science & Engineering (2022-2026). |
 
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
+## Tech Stack
 
-## Current objectives
-
-| Objective | Progress | Direction |
-| --- | ---: | --- |
-| **Ship LOCAL AI INFRASTRUCTURE v1.0 — Production-Ready Distributed Inference** | `65%` | Complete the distributed local LLM orchestration platform with multi-node inference, browser automation integration, and Open WebUI compatibility. Target: zero-config Docker deployment. |
-| **AGENTTIP — Open Rails for Humans and AI Agents** | `15%` | Evolve AgentTip into a clearer creator and agent payment layer with reliable x402 verification, USDC settlement, and a simple integration surface. |
-| **Open-Source AYU.OS Design System with Plugin Architecture** | `40%` | Extract the SVG component library, token system, and composition engine as a standalone OSS package. Enable theming, custom primitives, and framework-agnostic usage. |
-| **Publish FACIAL KEYGEN Research — Biometric Key Derivation for Post-Quantum Crypto** | `30%` | Formalize the biometric-to-cryptographic-key derivation pipeline. Submit to cryptography conference. Open-source reproducible implementation with security analysis. |
-
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
-
-## GitHub telemetry
-
-| Metric | Snapshot |
-| --- | ---: |
-| Public repositories | **27** |
-| Stars / forks | **5 / 3** |
-| Commits in the latest period | **332** |
-| Followers | **4** |
-
-<p align="center"><img src="assets/profile/sky-divider.svg" alt="" width="100%"></p>
-
-## Connect
-
-| Channel | Link |
+| Area | Technologies |
 | --- | --- |
-| **GitHub** | [AyuShetty](https://github.com/AyuShetty) |
-| **Email** | [ayush@ayushetty.me](mailto:ayush@ayushetty.me) |
-| **Website / Portfolio** | [ayushetty.me](https://ayushetty.me) |
-| **LinkedIn** | [ayushetty](https://linkedin.com/in/ayushetty) |
-| **X (Twitter)** | [@AyuShettyEth](https://x.com/AyuShettyEth) |
-| **Instagram** | [ayushetty.eth](https://instagram.com/ayushetty.eth) |
+| **Languages** | `TypeScript` · `Python` · `C#` · `JavaScript` · `SQL` · `Java` · `Swift` · `Solidity` |
+| **Frontend & Web** | `React` · `Next.js` · `Tailwind CSS` · `Three.js` · `HTML5 / CSS3` |
+| **Backend & Databases** | `Node.js` · `FastAPI` · `Express` · `ASP.NET Core MVC` · `Entity Framework Core` · `PostgreSQL` · `SQL Server` · `SQLite` · `MongoDB` · `REST APIs` |
+| **AI & Automation** | `Local LLMs (Ollama)` · `Gemini API` · `RAG Pipelines` · `Playwright` · `Chrome DevTools Protocol` · `OpenCV & MediaPipe` |
+| **Infra, Cloud & Web3** | `Docker` · `Linux` · `Git & GitHub Actions` · `Vercel` · `Ethereum / EIPs` · `x402 / Base` |
+
+## GitHub Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/AyuShetty/AyuShetty/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center"><sub><strong>27</strong> public repositories · <strong>332</strong> commits (1y) · <strong>106-day</strong> longest streak · Top languages: TypeScript (81.5%), JavaScript (5.6%), Swift (3.7%), CSS (3.2%)</sub></p>
 
 ---
 
-> Shipping real products. Exploring MPC/TSS security. Code that actually scales.
->
-> AYU.OS profile build **v3.0.0** · The README is generated from [`data/`](data/) and the visual system lives in [`components/`](components/).
-
-<p align="center"><sub>Built with care in Bangalore. Designed to be useful before it is impressive.</sub></p>
-
-</details>
+<p align="center"><sub>Built by <a href="https://ayushetty.me">Ayush N Shetty</a> · Bengaluru, India · <a href="mailto:ayush.avarch@gmail.com">ayush.avarch@gmail.com</a></sub></p>
