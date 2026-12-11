@@ -4,20 +4,13 @@
       "name": "job_apply_pilot",
       "title": "Job Apply Pilot",
       "description": "CDP browser-automation framework driving visible Chrome to fill and verify React, Angular, and Workday job applications across AI coding harnesses.",
-      "tech_stack": ["Python", "Playwright", "Chrome DevTools Protocol"],
+      "tech_stack": [
+        "Python",
+        "Playwright",
+        "Chrome DevTools Protocol"
+      ],
       "repo_url": "https://github.com/AyuShetty/job-apply-pilot",
       "demo_url": "",
-      "status": "active",
-      "featured": true,
-      "archive": false
-    },
-    {
-      "name": "oinkymd",
-      "title": "OinkyMD (Shefali Tutor)",
-      "description": "Personalized 3rd-year MBBS AI study partner with Gemini, RGUHS curriculum modes, spaced flashcards, auto-rescheduler, and a synced Telegram bot.",
-      "tech_stack": ["Python", "FastAPI", "SQLite", "Gemini"],
-      "repo_url": "https://github.com/AyuShetty/shefali-tutor",
-      "demo_url": "https://oinkymd.ayushetty.me",
       "status": "active",
       "featured": true,
       "archive": false
@@ -26,7 +19,13 @@
       "name": "local_ai_agent_infra",
       "title": "Local AI Agent Infrastructure (InterTalk)",
       "description": "Multi-agent AI workflow platform using Python, Docker, FastAPI, Next.js, MCP, and local LLMs for task automation, agent orchestration, and execution.",
-      "tech_stack": ["Python", "FastAPI", "Next.js", "Docker", "Local LLMs"],
+      "tech_stack": [
+        "Python",
+        "FastAPI",
+        "Next.js",
+        "Docker",
+        "Local LLMs"
+      ],
       "repo_url": "",
       "demo_url": "",
       "status": "active",
@@ -37,7 +36,12 @@
       "name": "eipsinsight",
       "title": "EIPsInsight v2.0",
       "description": "Ethereum governance analytics platform featuring data visualization, structured data processing, feedback workflows, and backend-driven reporting (ESP-backed).",
-      "tech_stack": ["TypeScript", "Next.js", "React", "PostgreSQL"],
+      "tech_stack": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "PostgreSQL"
+      ],
       "repo_url": "https://github.com/AvarchLLC/EIPsInsight",
       "demo_url": "https://e-i-p-s-insight.vercel.app",
       "status": "active",
@@ -48,7 +52,12 @@
       "name": "diecast_hotwheels",
       "title": "DieCast HotWheels Market",
       "description": "Full-stack e-commerce marketplace featuring user authentication, product listings, search, shopping cart, order management, REST APIs, and production deployment.",
-      "tech_stack": ["C#", "ASP.NET Core MVC", "Entity Framework Core", "SQL Server"],
+      "tech_stack": [
+        "C#",
+        "ASP.NET Core MVC",
+        "Entity Framework Core",
+        "SQL Server"
+      ],
       "repo_url": "",
       "demo_url": "",
       "status": "active",
@@ -59,7 +68,12 @@
       "name": "sankalpa_bda_gunjuru",
       "title": "BDA Gunjur Society Platform (Sankalpa)",
       "description": "Production full-stack civic work review and committee platform with authentication, role-based access, PostgreSQL integration, and Vercel serverless APIs.",
-      "tech_stack": ["JavaScript", "HTML", "PostgreSQL", "Vercel"],
+      "tech_stack": [
+        "JavaScript",
+        "HTML",
+        "PostgreSQL",
+        "Vercel"
+      ],
       "repo_url": "https://github.com/AyuShetty/sankalpa-bda-gunjuru-work-review",
       "demo_url": "https://bda-sankalpa-gunjur.ayushetty.me",
       "status": "active",
@@ -70,7 +84,12 @@
       "name": "virallens_rag",
       "title": "ViralLens RAG",
       "description": "Multi-tenant, citation-first document Q&A app with table-preserving PDF ingestion, document versioning, and a zero-config local TF-IDF fallback.",
-      "tech_stack": ["TypeScript", "Next.js", "Express", "SQLite"],
+      "tech_stack": [
+        "TypeScript",
+        "Next.js",
+        "Express",
+        "SQLite"
+      ],
       "repo_url": "https://github.com/AyuShetty/virallens-rag",
       "demo_url": "",
       "status": "active",
@@ -81,7 +100,13 @@
       "name": "juntrax_qa_assessment",
       "title": "Juntrax Tasks & QA Showcase",
       "description": "PSA task workspace and companion quality-engineering suite with Playwright browser/API automation, performance smoke tests, and GitHub Actions CI.",
-      "tech_stack": ["Next.js", "TypeScript", "Playwright", "Tailwind CSS", "GitHub Actions"],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Playwright",
+        "Tailwind CSS",
+        "GitHub Actions"
+      ],
       "repo_url": "https://github.com/AyuShetty/juntrax-qa-assessment",
       "demo_url": "https://tasks.ayushetty.me",
       "status": "active",
@@ -92,7 +117,13 @@
       "name": "eventpulse",
       "title": "EventPulse (Event Ticket Booking)",
       "description": "TDD full-stack event ticket booking system with JWT auth, capacity-checked reservations, SQLite persistence, and Vitest/Supertest integration coverage.",
-      "tech_stack": ["TypeScript", "React", "Express", "SQLite", "Vitest"],
+      "tech_stack": [
+        "TypeScript",
+        "React",
+        "Express",
+        "SQLite",
+        "Vitest"
+      ],
       "repo_url": "",
       "demo_url": "",
       "status": "active",
@@ -103,7 +134,13 @@
       "name": "agenttip",
       "title": "AgenTip",
       "description": "x402 payment layer on Base where humans tip, AI agents pay programmatically, and creators settle USDC.",
-      "tech_stack": ["TypeScript", "Python", "Base", "x402", "Prisma"],
+      "tech_stack": [
+        "TypeScript",
+        "Python",
+        "Base",
+        "x402",
+        "Prisma"
+      ],
       "repo_url": "https://github.com/AyuShetty/AgenTip",
       "demo_url": "",
       "status": "active",
@@ -114,7 +151,13 @@
       "name": "this_portfolio",
       "title": "3D Developer Portfolio",
       "description": "Personal developer portfolio featuring an interactive 3D dome gallery, scroll-driven motion, and custom design tokens.",
-      "tech_stack": ["Next.js", "TypeScript", "Three.js", "GSAP", "Tailwind CSS"],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Three.js",
+        "GSAP",
+        "Tailwind CSS"
+      ],
       "repo_url": "https://github.com/AyuShetty/PortFolio",
       "demo_url": "https://ayushetty.me",
       "status": "active",
@@ -125,7 +168,12 @@
       "name": "ethed",
       "title": "EIPsInsight Academy (Eth.Ed)",
       "description": "Full-stack Web3 learning platform with secure authentication, AI tutoring, backend API workflows, ENS certificates, and structured data management.",
-      "tech_stack": ["Next.js", "TypeScript", "Ethereum", "ENS"],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Ethereum",
+        "ENS"
+      ],
       "repo_url": "https://github.com/AyuShetty/ethed-frontend",
       "demo_url": "https://ethed.xyz",
       "status": "active",
@@ -136,7 +184,12 @@
       "name": "relikevibes",
       "title": "ReLikeVibes Portfolio",
       "description": "Modern production portfolio web application featuring responsive UI, interactive animations, and modern frontend architecture.",
-      "tech_stack": ["Next.js", "React", "TypeScript", "Vercel"],
+      "tech_stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Vercel"
+      ],
       "repo_url": "https://github.com/AyuShetty/ReLikeVibes",
       "demo_url": "https://relikevibes.vercel.app",
       "status": "active",
@@ -147,7 +200,11 @@
       "name": "ajaia_docs",
       "title": "Ajaia Docs",
       "description": "Collaborative rich-text document workspace with role-based permissions, local file parsing, and debounced persistence.",
-      "tech_stack": ["Next.js", "TypeScript", "Tailwind CSS"],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
       "repo_url": "https://github.com/AyuShetty/ajaia-docs-ayush1",
       "demo_url": "https://ajaia-docs-ayush1.vercel.app",
       "status": "active",
@@ -158,7 +215,12 @@
       "name": "etherworld_app",
       "title": "EtherWorld iOS App",
       "description": "Native iOS app for reading blockchain and crypto coverage from EtherWorld, featuring Firebase Auth, Apple/Google Sign-In, and Ghost CMS integration.",
-      "tech_stack": ["Swift", "Firebase", "Ghost CMS", "iOS"],
+      "tech_stack": [
+        "Swift",
+        "Firebase",
+        "Ghost CMS",
+        "iOS"
+      ],
       "repo_url": "https://github.com/AyuShetty/EtherWorld_App",
       "demo_url": "",
       "status": "active",
@@ -169,7 +231,12 @@
       "name": "prodtracker",
       "title": "ProdTracker",
       "description": "Productivity tracking and invoicing platform built with Next.js, Prisma, Supabase, and Radix UI components.",
-      "tech_stack": ["Next.js", "TypeScript", "Prisma", "Supabase"],
+      "tech_stack": [
+        "Next.js",
+        "TypeScript",
+        "Prisma",
+        "Supabase"
+      ],
       "repo_url": "https://github.com/AyuShetty/ProdTracker",
       "demo_url": "",
       "status": "active",
@@ -180,7 +247,12 @@
       "name": "facial_keygen",
       "title": "Facial Keygen",
       "description": "Biometric cryptographic key derivation research pipeline using facial embeddings and computer vision.",
-      "tech_stack": ["Python", "OpenCV", "MediaPipe", "PyTorch"],
+      "tech_stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "PyTorch"
+      ],
       "repo_url": "https://github.com/AyuShetty/Facial-Keygen",
       "demo_url": "",
       "status": "active",
@@ -191,7 +263,12 @@
       "name": "airgesture",
       "title": "AirGesture",
       "description": "Real-time hand gesture recognition for touchless presentation and screen control.",
-      "tech_stack": ["Python", "OpenCV", "MediaPipe", "PyAutoGUI"],
+      "tech_stack": [
+        "Python",
+        "OpenCV",
+        "MediaPipe",
+        "PyAutoGUI"
+      ],
       "repo_url": "https://github.com/AyuShetty/AirGesture",
       "demo_url": "",
       "status": "active",
@@ -202,7 +279,12 @@
       "name": "ayu_os",
       "title": "AYU.OS GitHub Profile",
       "description": "Data-driven GitHub profile and build pipeline generating static SVG banners, Markdown tables, and automated validation.",
-      "tech_stack": ["Python", "SVG", "GitHub Actions", "Design Tokens"],
+      "tech_stack": [
+        "Python",
+        "SVG",
+        "GitHub Actions",
+        "Design Tokens"
+      ],
       "repo_url": "https://github.com/AyuShetty/AyuShetty",
       "demo_url": "https://ayushetty.me",
       "status": "active",
