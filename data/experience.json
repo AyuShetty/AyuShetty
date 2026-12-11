@@ -7,7 +7,7 @@
       "start": "2025",
       "end": "2026",
       "current": false,
-      "description": "Shipped production React and Next.js features, designed and integrated REST APIs, and collaborated across architecture and deployments.",
+      "description": "Developed and shipped production features across React/Next.js applications and backend-integrated systems, designed REST APIs, and collaborated on architecture and deployments.",
       "achievements": [
         "Developed and shipped production-ready features across React/Next.js applications and backend-integrated systems",
         "Designed and integrated REST APIs, improving application functionality and maintainability",
@@ -22,11 +22,12 @@
       "start": "2026",
       "end": "2026",
       "current": false,
-      "description": "Supported operations, partnerships, and workflow execution across Web3 events including Shiphouse Bali.",
+      "description": "Supported operations and strategy initiatives across Web3 events including Shiphouse Bali, covering event execution, partnerships, and workflow optimization.",
       "achievements": [
-        "Coordinated operations, partner workflows, and event execution across Web3 initiatives"
+        "Supported operations and strategy initiatives across Web3 events, including event execution, partnerships, and workflow optimization",
+        "Improved cross-team coordination and delivery across Web3 initiatives including Shiphouse Bali"
       ],
-      "technologies": ["Operations", "Partnerships", "Web3 Ecosystem"]
+      "technologies": ["Operations", "Strategy", "Partnerships", "Web3 Ecosystem"]
     },
     {
       "role": "Technical Contributor & Author",
@@ -35,12 +36,26 @@
       "start": "2024",
       "end": "2026",
       "current": false,
-      "description": "Published 250+ technical articles on Ethereum and protocol development, and contributed to products supported by the Ethereum Ecosystem Support Program (ESP).",
+      "description": "Published 250+ technical articles on Ethereum, blockchain infrastructure, and protocol development, and contributed to products supported by the Ethereum Ecosystem Support Program (ESP).",
       "achievements": [
         "Published 250+ technical articles on Ethereum, blockchain infrastructure, and protocol development",
         "Contributed to products supported through the Ethereum Ecosystem Support Program (ESP)"
       ],
-      "technologies": ["Ethereum", "EIPs", "Next.js", "TypeScript"]
+      "technologies": ["Ethereum", "EIPs", "Next.js", "TypeScript", "Swift"]
+    },
+    {
+      "role": "Community & Education Intern",
+      "company": "Diya Ghar",
+      "location": "India",
+      "start": "2024",
+      "end": "2025",
+      "current": false,
+      "description": "Contributed to educational and community development initiatives by mentoring children, supporting learning activities, and collaborating with volunteers.",
+      "achievements": [
+        "Mentored children and supported structured learning activities in an inclusive environment",
+        "Collaborated with volunteers across community development initiatives"
+      ],
+      "technologies": ["Mentorship", "Community Development", "Education"]
     },
     {
       "role": "President (2025-2026) & Vice-President (2024-2025)",
@@ -49,12 +64,26 @@
       "start": "2024",
       "end": "2026",
       "current": false,
-      "description": "Led a 25+ member student organization and held leadership roles across 10+ campus technical clubs including GDG NMAMIT and CSI NMAMIT.",
+      "description": "Led a 25+ member student mental health organization, coordinating award-winning outreach programs, partnerships, volunteer strategy, and event execution.",
       "achievements": [
-        "Led 25+ member student organization at NMAM Institute of Technology",
-        "Active leadership across Google Developers Club NMAMIT and Computer Science Society of India NMAMIT"
+        "Led a 25+ member student mental health organization as President (2025-2026) after serving as Vice-President (2024-2025)",
+        "Coordinated campus-wide outreach programs, cross-functional teams, partnerships, and award-winning peer support initiatives"
       ],
-      "technologies": ["Leadership", "Community", "Technical Workshops"]
+      "technologies": ["Leadership", "Community Strategy", "Partnerships", "Event Execution"]
+    },
+    {
+      "role": "Campus Leadership & Community",
+      "company": "GDG NMAMIT, CSI NMAMIT & 10+ University Clubs",
+      "location": "Nitte, Karnataka",
+      "start": "2022",
+      "end": "2026",
+      "current": false,
+      "description": "Held leadership roles across 10+ university organizations including Google Developers Club NMAMIT, CSI NMAMIT, Club Rachana, and Vista.",
+      "achievements": [
+        "Led branding, technical event promotions, social media campaigns, and student engagement initiatives",
+        "Managed cross-club collaboration and event publicity for technical and cultural events"
+      ],
+      "technologies": ["Community Leadership", "Technical Workshops", "Event Management"]
     },
     {
       "role": "B.Tech in Information Science & Engineering",
