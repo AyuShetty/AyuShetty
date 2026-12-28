@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-27T12:42:31.795315+00:00",
-  "public_repos": 33,
+  "generated_at": "2026-12-28T15:39:06.490495+00:00",
+  "public_repos": 35,
   "total_stars": 6,
   "total_forks": 3,
-  "total_commits_1y": 466,
+  "total_commits_1y": 496,
   "followers": 4,
   "following": 9,
   "top_languages": [
     {
       "language": "TypeScript",
       "bytes": 7651010,
-      "percentage": 81.3
+      "percentage": 70.7
+    },
+    {
+      "language": "QML",
+      "bytes": 997803,
+      "percentage": 9.2
+    },
+    {
+      "language": "Python",
+      "bytes": 638175,
+      "percentage": 5.9
     },
     {
       "language": "JavaScript",
       "bytes": 418558,
-      "percentage": 4.4
-    },
-    {
-      "language": "Python",
-      "bytes": 410031,
-      "percentage": 4.4
+      "percentage": 3.9
     },
     {
       "language": "HTML",
       "bytes": 354720,
-      "percentage": 3.8
+      "percentage": 3.3
     },
     {
       "language": "Swift",
       "bytes": 275974,
-      "percentage": 2.9
+      "percentage": 2.6
     },
     {
       "language": "CSS",
       "bytes": 244268,
-      "percentage": 2.6
+      "percentage": 2.3
+    },
+    {
+      "language": "Shell",
+      "bytes": 164451,
+      "percentage": 1.5
+    },
+    {
+      "language": "Lua",
+      "bytes": 17968,
+      "percentage": 0.2
     },
     {
       "language": "Rust",
       "bytes": 15572,
-      "percentage": 0.2
-    },
-    {
-      "language": "PLpgSQL",
-      "bytes": 11965,
-      "percentage": 0.1
-    },
-    {
-      "language": "Shell",
-      "bytes": 8854,
-      "percentage": 0.1
-    },
-    {
-      "language": "Java",
-      "bytes": 8438,
       "percentage": 0.1
     }
   ],
-  "streak_current": 25,
+  "streak_current": 26,
   "streak_longest": 106
 }
